@@ -1,0 +1,6 @@
+.venv
+data
+notebooks
+catboost_info
+__pycache__
+*.ipynb
