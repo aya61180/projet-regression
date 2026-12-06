@@ -72,6 +72,11 @@ Ouvre ensuite http://127.0.0.1:8000/docs pour tester l'API.
 docker build -t api-regression .
 docker run -p 8000:8000 api-regression
 ```
+## Aperçu de l'API
+
+![Interface Swagger de l'API](images/api_docs.png)
+
+![Réponse de l'API : ventes prédites](images/api_reponse.png)
 
 ## Exemple d'utilisation
 
